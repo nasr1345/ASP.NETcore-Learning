@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspLearn", "AspLearn\AspLearn.csproj", "{212236F7-A047-474F-85CE-B6E7298F08FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{212236F7-A047-474F-85CE-B6E7298F08FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{212236F7-A047-474F-85CE-B6E7298F08FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{212236F7-A047-474F-85CE-B6E7298F08FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{212236F7-A047-474F-85CE-B6E7298F08FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC1A593A-E354-47EF-8EE1-6426DC731277}
+	EndGlobalSection
+EndGlobal
